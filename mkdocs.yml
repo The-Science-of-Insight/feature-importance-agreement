@@ -1,0 +1,12 @@
+site_name: attribution-agreement-audit
+site_description: "In simulation, a paired SHAP test flagged missed signal at similar accuracy"
+site_url: https://the-science-of-insight.github.io/attribution-agreement-audit/
+repo_url: https://github.com/The-Science-of-Insight/attribution-agreement-audit
+repo_name: The-Science-of-Insight/attribution-agreement-audit
+theme:
+  name: material
+  features: [content.code.copy]
+markdown_extensions: [admonition, tables, pymdownx.superfences, {toc: {permalink: true}}]
+nav:
+  - Home: index.md
+  - How it was made: method.md
