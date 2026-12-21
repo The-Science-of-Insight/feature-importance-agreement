@@ -49,6 +49,10 @@ attribution-agreement-audit --help          # or: python -m attribution_agreemen
 | `audit(imp_a, imp_b, names=None, X=None, phi_a=None, phi_b=None, family_a="A", family_b="B", scores=None, k=TOPK, group_threshold=0.9, alpha=0.05, min_ranks=2.0, score_tol=0.01, seed=0)` |
 | `paired_refits(X, y, families, B=30, n_eval=300, n_bg=200, seed=0)` |
 
+## Worked example
+
+[docs/examples/walkthrough.ipynb](examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
+
 ## When to trust it
 
 Every result from this tool is scoped to the case study's simulation. The docstring below, copied verbatim from the reviewed code, says when to trust it and when not to.
