@@ -1,8 +1,8 @@
-site_name: attribution-agreement-audit
+site_name: feature-importance-agreement
 site_description: "In simulation, a paired SHAP test flagged missed signal at similar accuracy"
-site_url: https://the-science-of-insight.github.io/attribution-agreement-audit/
-repo_url: https://github.com/The-Science-of-Insight/attribution-agreement-audit
-repo_name: The-Science-of-Insight/attribution-agreement-audit
+site_url: https://the-science-of-insight.github.io/feature-importance-agreement/
+repo_url: https://github.com/The-Science-of-Insight/feature-importance-agreement
+repo_name: The-Science-of-Insight/feature-importance-agreement
 theme:
   name: material
   features: [content.code.copy]

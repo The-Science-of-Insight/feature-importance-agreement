@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "soi-attribution-agreement-audit"
+name = "soi-feature-importance-agreement"
 version = "0.1.0"
 description = "In simulation, a paired SHAP test flagged missed signal at similar accuracy. From a Science of Insight case study; tested in simulation."
 readme = "README.md"
@@ -28,19 +28,19 @@ dependencies = ["numpy>=1.24"]
 pandas = ["pandas>=1.5"]
 test = ["pytest>=7", "pytest-xdist>=3", "pandas>=1.5"]
 docs = ["mkdocs-material>=9.5"]
-dev = ["soi-attribution-agreement-audit[test,docs]", "build>=1.2", "twine>=5", "ruff>=0.5"]
+dev = ["soi-feature-importance-agreement[test,docs]", "build>=1.2", "twine>=5", "ruff>=0.5"]
 
 [project.scripts]
-attribution-agreement-audit = "attribution_agreement_audit.__main__:run"
+feature-importance-agreement = "feature_importance_agreement.__main__:run"
 
 [project.urls]
-Homepage = "https://github.com/The-Science-of-Insight/attribution-agreement-audit"
-Documentation = "https://the-science-of-insight.github.io/attribution-agreement-audit/"
+Homepage = "https://github.com/The-Science-of-Insight/feature-importance-agreement"
+Documentation = "https://the-science-of-insight.github.io/feature-importance-agreement/"
 "Case study" = "https://insight.agenticstandardmodel.ai/datascience/2026-12-17/case/"
-Issues = "https://github.com/The-Science-of-Insight/attribution-agreement-audit/issues"
+Issues = "https://github.com/The-Science-of-Insight/feature-importance-agreement/issues"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/attribution_agreement_audit"]
+packages = ["src/feature_importance_agreement"]
 
 [tool.hatch.build.targets.sdist]
 include = ["src", "tests", "benchmarks", "docs", "README.md", "LICENSE", "CHANGELOG.md", "mkdocs.yml"]

@@ -1,6 +1,8 @@
 {
- "repo": "attribution-agreement-audit",
- "dist": "soi-attribution-agreement-audit",
+ "repo": "feature-importance-agreement",
+ "dist": "soi-feature-importance-agreement",
+ "module": "feature_importance_agreement",
+ "old_repo": "attribution-agreement-audit",
  "tool": "attribution_agreement_audit",
  "version": "0.1.0",
  "domain": "datascience",

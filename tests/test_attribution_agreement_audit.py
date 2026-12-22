@@ -12,7 +12,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 inv = load_study()  # noqa: E402
-import attribution_agreement_audit as aaa  # noqa: E402
+import feature_importance_agreement as aaa  # noqa: E402
 
 SHARED = ("rankdata", "spearman", "kendall_tau_b", "topk_jaccard", "chance_topk_jaccard", "within_cross_units",
           "signflip_pvalue", "correlation_groups", "group_importance", "rank_displacement", "verdict", "displaced",

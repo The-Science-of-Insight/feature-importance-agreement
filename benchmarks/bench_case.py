@@ -1,7 +1,7 @@
 """Benchmark case for attribution_agreement_audit: make(n, rng) returns a zero-argument call to time."""
 import numpy as np
 
-import attribution_agreement_audit as tool
+import feature_importance_agreement as tool
 
 SIZES = {"small": 50, "large": 200}
 

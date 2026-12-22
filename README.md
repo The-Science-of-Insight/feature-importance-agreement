@@ -1,13 +1,15 @@
-# attribution-agreement-audit
+# feature-importance-agreement
 
-[![CI](https://github.com/The-Science-of-Insight/attribution-agreement-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/attribution-agreement-audit/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/soi-attribution-agreement-audit.svg)](https://pypi.org/project/soi-attribution-agreement-audit/)
+[![CI](https://github.com/The-Science-of-Insight/feature-importance-agreement/actions/workflows/ci.yml/badge.svg)](https://github.com/The-Science-of-Insight/feature-importance-agreement/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/soi-feature-importance-agreement.svg)](https://pypi.org/project/soi-feature-importance-agreement/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 ![Status](https://img.shields.io/badge/status-prototype%2C%20simulation--tested-orange)
 
 **In simulation, a paired SHAP test flagged missed signal at similar accuracy.**
 
 attribution_agreement_audit is a Python tool: given feature importances from two model families refitted on the same bootstrap resamples, and optionally per-row attributions and the data, it returns agreement scores, a one-sided paired test, a verdict (consistent, proxy substitution or families disagree), displaced features and warnings. Use it before presenting one model's SHAP ranking. Tested only in simulation.
+
+In its case study, and in the docstring below, this tool is called `attribution_agreement_audit`. Import it as `feature_importance_agreement`.
 
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
 Data science methods case study (2026-12-17): [overview](https://insight.agenticstandardmodel.ai/datascience/2026-12-17/case/) · [paper](https://insight.agenticstandardmodel.ai/datascience/2026-12-17/paper/) ·
@@ -16,7 +18,7 @@ Data science methods case study (2026-12-17): [overview](https://insight.agentic
 ## Install
 
 ```bash
-pip install soi-attribution-agreement-audit
+pip install soi-feature-importance-agreement
 ```
 
 numpy is the only dependency (pandas optional). Python 3.10 or newer.
@@ -24,11 +26,11 @@ numpy is the only dependency (pandas optional). Python 3.10 or newer.
 ## Use
 
 ```python
-import attribution_agreement_audit
+import feature_importance_agreement
 ```
 
 ```bash
-attribution-agreement-audit --help          # or: python -m attribution_agreement_audit --help
+feature-importance-agreement --help          # or: python -m feature_importance_agreement --help
 ```
 
 | Function |
@@ -48,6 +50,10 @@ attribution-agreement-audit --help          # or: python -m attribution_agreemen
 | `wilson(k, n, z=1.96)` |
 | `audit(imp_a, imp_b, names=None, X=None, phi_a=None, phi_b=None, family_a="A", family_b="B", scores=None, k=TOPK, group_threshold=0.9, alpha=0.05, min_ranks=2.0, score_tol=0.01, seed=0)` |
 | `paired_refits(X, y, families, B=30, n_eval=300, n_bg=200, seed=0)` |
+
+## Worked example
+
+[docs/examples/walkthrough.ipynb](docs/examples/walkthrough.ipynb) applies the tool to data outside its case study, step by step, with outputs.
 
 ## When to trust it
 
@@ -132,7 +138,7 @@ python benchmarks/bench.py
 
 ## Documentation
 
-[https://the-science-of-insight.github.io/attribution-agreement-audit/](https://the-science-of-insight.github.io/attribution-agreement-audit/) (built from `docs/` with `mkdocs serve`).
+[https://the-science-of-insight.github.io/feature-importance-agreement/](https://the-science-of-insight.github.io/feature-importance-agreement/) (built from `docs/` with `mkdocs serve`).
 
 ## Releases
 

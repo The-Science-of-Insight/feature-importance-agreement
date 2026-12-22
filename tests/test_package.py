@@ -2,23 +2,23 @@
 import subprocess
 import sys
 
-import attribution_agreement_audit
+import feature_importance_agreement
 
 
 def test_imports_from_installed_package():
-    assert "site-packages" in attribution_agreement_audit.__file__ or "dist-packages" in attribution_agreement_audit.__file__ or "src" in attribution_agreement_audit.__file__
+    assert "site-packages" in feature_importance_agreement.__file__ or "dist-packages" in feature_importance_agreement.__file__ or "src" in feature_importance_agreement.__file__
 
 
 def test_docstring_says_when_to_trust_it():
-    doc = (attribution_agreement_audit.__doc__ or "").lower()
+    doc = (feature_importance_agreement.__doc__ or "").lower()
     assert len(doc) > 400 and ("trust" in doc or "when not" in doc)
 
 
 def test_version():
-    assert getattr(attribution_agreement_audit, "__version__", "0.1.0") == "0.1.0"
+    assert getattr(feature_importance_agreement, "__version__", "0.1.0") == "0.1.0"
 
 
 def test_command_line_help():
-    r = subprocess.run([sys.executable, "-m", "attribution_agreement_audit", "--help"], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "-m", "feature_importance_agreement", "--help"], capture_output=True, text=True)
     out = (r.stdout + r.stderr).lower()
     assert "usage" in out or "attribution_agreement_audit" in out
