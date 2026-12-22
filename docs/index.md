@@ -12,8 +12,8 @@ attribution_agreement_audit is a Python tool: given feature importances from two
 In its case study, and in the docstring below, this tool is called `attribution_agreement_audit`. Import it as `feature_importance_agreement`.
 
 A product of [The Science of Insight](https://github.com/The-Science-of-Insight). It came out of a published
-Data science methods case study (2026-12-17): [overview](https://insight.agenticstandardmodel.ai/datascience/2026-12-17/case/) · [paper](https://insight.agenticstandardmodel.ai/datascience/2026-12-17/paper/) ·
-[software](https://insight.agenticstandardmodel.ai/datascience/2026-12-17/software/) · [research log](https://insight.agenticstandardmodel.ai/datascience/2026-12-17/log/).
+Data science methods case study (2026-12-17): [overview](https://insight.agenticstandardmodel.ai/datascience/2026-12-17/case/) · [paper](https://insight.agenticstandardmodel.ai/datascience/2026-12-17/case/paper/) ·
+[software](https://insight.agenticstandardmodel.ai/datascience/2026-12-17/case/software/) · [knowledge graph](https://insight.agenticstandardmodel.ai/datascience/2026-12-17/case/graph/).
 
 ## Install
 
